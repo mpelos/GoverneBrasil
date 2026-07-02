@@ -1,0 +1,162 @@
+import type { EventoExogeno } from '@governe/engine';
+
+/**
+ * Eventos exógenos (PRD RQ-C5): o acaso existe, é claramente sinalizado como
+ * exógeno, e nunca domina a partida. Sorteio com RNG determinístico da seed.
+ */
+export const eventos: EventoExogeno[] = [
+  {
+    id: 'escandalo_ministerio',
+    titulo: 'Escândalo: esquema de propinas em ministério',
+    descricao:
+      'A imprensa revela um esquema de superfaturamento num ministério entregue a indicação política. O escândalo não é seu — mas o governo é.',
+    probabilidadePorTurno: 0.07,
+    turnoMinimo: 4,
+    unico: true,
+    consequencias: [
+      {
+        alvo: { tipo: 'segmento', id: 'classe_media' },
+        defasagem: 0,
+        duracao: 4,
+        delta: -3,
+        rotulo: 'escandalo: corrupção respinga no Planalto',
+        mecanismo: 'Escândalo em ministério é do presidente perante a opinião pública, independentemente de quem indicou — a classe média formadora de opinião reage primeiro e mais forte.',
+        precedentes: ['mensalao_coalizao'],
+        confianca: 'consenso_forte',
+      },
+      {
+        alvo: { tipo: 'capital_politico' },
+        defasagem: 0,
+        duracao: 3,
+        delta: -3,
+        rotulo: 'pauta sequestrada pelo escândalo',
+        mecanismo: 'Com CPI no horizonte e imprensa em cima, o Congresso encarece cada voto e a agenda do governo para de andar.',
+        precedentes: ['mensalao_coalizao'],
+        confianca: 'consenso_forte',
+      },
+    ],
+  },
+  {
+    id: 'choque_commodities_alta',
+    titulo: 'Boom de commodities: China puxa preços',
+    descricao:
+      'Pacote de estímulo chinês dispara os preços de soja, minério e petróleo. O vento sopra a favor — a pergunta é o que você faz com ele.',
+    probabilidadePorTurno: 0.05,
+    turnoMinimo: 3,
+    unico: true,
+    consequencias: [
+      {
+        alvo: { tipo: 'indicador', id: 'crescimento' },
+        defasagem: 1,
+        duracao: 6,
+        delta: 0.15,
+        rotulo: 'exportações puxam a atividade',
+        mecanismo: 'Commodity valorizada é renda entrando no país: o boom dos anos 2000 mostrou o tamanho do vento — e a tentação de confundi-lo com mérito próprio.',
+        precedentes: ['salario_minimo_2004_2014'],
+        confianca: 'consenso_forte',
+      },
+      {
+        alvo: { tipo: 'indicador', id: 'cambio' },
+        defasagem: 1,
+        duracao: 4,
+        delta: -0.12,
+        rotulo: 'dólar cede com a entrada de divisas',
+        mecanismo: 'Exportação recorde traz dólares; o real se valoriza e alivia a inflação importada.',
+        precedentes: ['salario_minimo_2004_2014'],
+        confianca: 'consenso_forte',
+      },
+      {
+        alvo: { tipo: 'segmento', id: 'agronegocio' },
+        defasagem: 0,
+        duracao: 5,
+        delta: 4,
+        rotulo: 'campo em ano de ouro',
+        mecanismo: 'Preço internacional alto é margem direta no campo; o humor do setor acompanha Chicago tanto quanto Brasília.',
+        precedentes: ['salario_minimo_2004_2014'],
+        confianca: 'consenso_forte',
+      },
+    ],
+  },
+  {
+    id: 'tempestade_externa',
+    titulo: 'Crise global: aversão a risco emergente',
+    descricao:
+      'Um choque financeiro internacional faz investidores fugirem de mercados emergentes em bloco. Não foi você — mas a conta chega em real.',
+    probabilidadePorTurno: 0.05,
+    turnoMinimo: 5,
+    unico: true,
+    consequencias: [
+      {
+        alvo: { tipo: 'indicador', id: 'cambio' },
+        defasagem: 0,
+        duracao: 4,
+        delta: 0.2,
+        rotulo: 'fuga global para o dólar',
+        mecanismo: 'Em pânico global, capital sai de todos os emergentes juntos — o câmbio sobe independentemente dos fundamentos locais (1999 ensinou).',
+        precedentes: ['plano_real_1994'],
+        confianca: 'consenso_forte',
+      },
+      {
+        alvo: { tipo: 'indicador', id: 'risco_pais' },
+        defasagem: 0,
+        duracao: 4,
+        delta: 30,
+        rotulo: 'prêmio de risco emergente dispara',
+        mecanismo: 'A régua global reprecifica: quem tem fragilidade fiscal paga mais caro na turbulência — o choque externo pune desequilíbrios internos preexistentes.',
+        precedentes: ['plano_real_1994', 'teto_gastos_2016'],
+        confianca: 'consenso_forte',
+      },
+      {
+        alvo: { tipo: 'indicador', id: 'inflacao' },
+        defasagem: 2,
+        duracao: 4,
+        delta: 0.3,
+        rotulo: 'câmbio alto vira preço na prateleira',
+        mecanismo: 'Dólar mais caro encarece combustível, trigo e insumos — o repasse cambial chega ao consumidor em dois a quatro meses.',
+        precedentes: ['plano_real_1994'],
+        confianca: 'consenso_forte',
+      },
+    ],
+  },
+  {
+    id: 'greve_caminhoneiros',
+    titulo: 'Bloqueios: caminhoneiros param o país',
+    descricao:
+      'Alta acumulada do diesel detona bloqueios em rodovias de vários estados. Em dias, faltam combustível e alimentos. O relógio corre contra você.',
+    probabilidadePorTurno: 0.06,
+    turnoMinimo: 6,
+    unico: true,
+    consequencias: [
+      {
+        alvo: { tipo: 'indicador', id: 'desabastecimento' },
+        defasagem: 0,
+        duracao: 2,
+        delta: 12,
+        rotulo: 'o país para em uma semana',
+        mecanismo: 'Dependência rodoviária transforma o transporte num ponto único de falha nacional: 2018 provou que dez dias de bloqueio esvaziam prateleiras e postos do país inteiro.',
+        precedentes: ['greve_caminhoneiros_2018'],
+        confianca: 'consenso_forte',
+      },
+      {
+        alvo: { tipo: 'segmento', id: 'base_popular' },
+        defasagem: 0,
+        duracao: 3,
+        delta: -4,
+        rotulo: 'prateleira vazia tem culpado: o governo',
+        mecanismo: 'Crise de abastecimento é cobrada de quem governa, qualquer que seja a causa — a popularidade de 2018 nunca se recuperou do episódio.',
+        precedentes: ['greve_caminhoneiros_2018'],
+        confianca: 'consenso_forte',
+      },
+      {
+        alvo: { tipo: 'segmento', id: 'empresariado' },
+        defasagem: 0,
+        duracao: 2,
+        delta: -3,
+        rotulo: 'produção parada, prejuízo contando',
+        mecanismo: 'Linha de produção sem insumo e carga parada na estrada: o custo empresarial de cada dia de bloqueio é imediato e mensurável.',
+        precedentes: ['greve_caminhoneiros_2018'],
+        confianca: 'consenso_forte',
+      },
+    ],
+  },
+];

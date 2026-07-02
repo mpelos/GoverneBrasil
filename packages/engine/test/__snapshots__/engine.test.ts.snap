@@ -1,0 +1,16 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`golden turn (snapshot de balanceamento) > partida-fixture produz estado estável conhecido 1`] = `
+{
+  "aprovacao": "46.1",
+  "capital": "57.6",
+  "divida": "94.1",
+  "eventos": [
+    "greve_caminhoneiros",
+    "tempestade_externa",
+  ],
+  "fim": "mandato_concluido",
+  "inflacao": "7.9",
+  "turno": 18,
+}
+`;
