@@ -1,0 +1,110 @@
+packages/engine/src/engine.ts
+  s_ee32ee32f29589::t_01fce0b67d6c37 165,168-176
+  s_ee32ee32f29589::t_80e8b4a4e42f91 307-311
+  s_ee32ee32f29589::t_0f7515dc0282dc 239-242
+  s_ee32ee32f29589::t_4958783029ddee 1-164,166-167,177-238,243-306,312-421,436-438
+  s_ee32ee32f29589::t_71ac91f4bd7c34 422-435
+packages/content/src/eventos.ts
+  s_ee32ee32f29589::t_6991b27c3d00ac 1-162
+packages/engine/src/validarConteudo.ts
+  s_ee32ee32f29589::t_244fb35b811764 1-55
+packages/content/src/precedentes.ts
+  s_ee32ee32f29589::t_e3fee5144b4088 1-447
+packages/content/src/narrativa.ts
+  s_ee32ee32f29589::t_d26a5267159101 41,45
+  s_ee32ee32f29589::t_8bedd83c08498c 125,128-137
+  s_ee32ee32f29589::t_ad2162f0c61851 1-40,42-44,46-124,126-127,138-156
+apps/web/src/main.tsx
+  s_ee32ee32f29589::t_df12ef6fad2c28 1-10
+packages/engine/src/legado.ts
+  s_ee32ee32f29589::t_9e4e2462650779 1-99
+packages/engine/test/engine.test.ts
+  s_ee32ee32f29589::t_57feacbbd72320 1-146
+packages/engine/src/index.ts
+  s_ee32ee32f29589::t_07fee9eec59269 1-5
+apps/web/index.html
+  s_ee32ee32f29589::t_279b46c78a733a 1-20
+package.json
+  s_ee32ee32f29589::t_9ce29bc2141397 1-13,17-20
+  s_ee32ee32f29589::t_4de4e5360ea133 14-16
+apps/web/src/styles.css
+  s_ee32ee32f29589::t_4ca0bb86a93a0e 1-419
+scripts/jogar-partida.ts
+  s_ee32ee32f29589::t_a1c7ca43280356 1-50
+packages/content/src/index.ts
+  s_ee32ee32f29589::t_7048e7a8eb579c 20
+  s_ee32ee32f29589::t_0aa0abbf1f7972 1-19
+packages/engine/package.json
+  s_ee32ee32f29589::t_30229cf1467f8c 1-11,13-16
+  s_ee32ee32f29589::t_afeba095b26fa2 12
+packages/content/tsconfig.json
+  s_ee32ee32f29589::t_54ff8cd2eedd87 1-5
+.gitignore
+  s_ee32ee32f29589::t_1fc6108f123edd 1-7
+packages/content/src/segmentos.ts
+  s_ee32ee32f29589::t_237103d8309613 1-72
+packages/content/src/decisoes.ts
+  s_ee32ee32f29589::t_c726463346abcd 1-859,870-911
+  s_ee32ee32f29589::t_517f6afa6031ae 860-869
+apps/web/package.json
+  s_ee32ee32f29589::t_0ab7f4eb6ef9d4 1-25
+packages/engine/tsconfig.json
+  s_ee32ee32f29589::t_1eef7f444b2936 1-5
+packages/engine/src/types.ts
+  s_ee32ee32f29589::t_b0086750f9d31c 1-98,100-102,105-282
+  s_ee32ee32f29589::t_e94539b20c1ee9 99,103-104
+packages/content/package.json
+  s_ee32ee32f29589::t_3c6e454bf90e5d 1-18
+packages/content/test/conteudo.test.ts
+  s_ee32ee32f29589::t_1bb12795dbb8f2 1-37
+pnpm-workspace.yaml
+  s_ee32ee32f29589::t_6ef4c4c68dcca4 1-3
+tsconfig.base.json
+  s_ee32ee32f29589::t_a07c2d97287941 1-15
+apps/web/tsconfig.json
+  s_ee32ee32f29589::t_4fb414e614d62a 1-9
+packages/content/src/indicadores.ts
+  s_ee32ee32f29589::t_8bdb41805c8bf7 1-118
+config/llm-tiers.json
+  s_ee32ee32f29589::t_79ab11278fd29c 1-55
+apps/web/src/partida.ts
+  s_ee32ee32f29589::t_dc265b00a70acf 1-55
+packages/content/src/llm.ts
+  s_ee32ee32f29589::t_93e0c32aca9138 1-116
+README.md
+  s_ee32ee32f29589::t_729be102d2c1a8 1-43
+apps/web/vite.config.ts
+  s_ee32ee32f29589::t_b93787666d7a16 1-7
+packages/engine/src/rng.ts
+  s_ee32ee32f29589::t_574180d0b187c0 1-26
+packages/content/src/arquetipos.ts
+  s_ee32ee32f29589::t_5ae0610ea26009 1-80
+apps/web/src/App.tsx
+  s_ee32ee32f29589::t_20054f5e26ea16 1-606
+packages/engine/test/__snapshots__/engine.test.ts.snap
+  s_ee32ee32f29589::t_c3709ee0591988 1-16
+pnpm-lock.yaml
+  s_ee32ee32f29589::t_8cdca1a734bac1 1-1853
+docs/.claude/scheduled_tasks.lock
+  s_ee32ee32f29589::t_4bb5ff996938d4 1
+docs/ARQUITETURA.md
+  s_ee32ee32f29589::t_1110a44f41e23c 1-362
+docs/PRD.md
+  s_ee32ee32f29589::t_75ee1d77cedad5 1-583
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.8",
+  "base_commit_sha": "39fea64d58ab623a6b15ecb8e6ab3b42b068e501",
+  "prompts": {},
+  "sessions": {
+    "s_ee32ee32f29589": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3b70d803-144c-4284-a7d3-078f9871bb4e",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Marcelo Pélos <mpelos@gmail.com>"
+    }
+  }
+}
